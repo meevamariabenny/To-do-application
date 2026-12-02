@@ -1,0 +1,26 @@
+{
+  "name": "todo-app-server",
+  "version": "1.0.0",
+  "description": "Express and MongoDB REST API for the Full-Stack To-Do Application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "todo",
+    "express",
+    "mongodb",
+    "mongoose"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
